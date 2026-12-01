@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <fieldset>
+        <legend>Dados do Cliente</legend>
+        <form action="">
+            <label for="nome"> Nome:</label>
+            <input type="text" id="nome" name="nome">
+            <br></br>
+
+            <label for="email"> Email:</label>
+            <input type="email" id="email" name="email">
+            <br></br>
+            <label for="telefone"> Telefone:</label>
+            <input type="tel" id="telefone" name="telefone">
+            <br></br>
+            <input type="submit" value="Enviar">
+
+        </form>
+    </fieldset>
+
+    <fieldset>
+        <p>
+        <legend>Configuração de hardware</legend>
+        <label for="gpu">Placa de vídeo:</label>
+        <select id="gpu" name="gpu" required>
+            <option value="gtx1660">NVIDIA GTX 1660</option>
+            <option value="rtx3080">NVIDIA RTX 3080</option>
+            <option value="rx6800">AMD RX 6800</option>
+        </select>
+        
+        <P>
+            <strong>Objetivo da maquina </strong>
+            <input type="radio" id="jogos" name="jogos" value="jogos" required>
+            <label for="jogos">Jogos</label>
+            
+            <input type="radio" id="streaming" name="streaming" value="streaming">
+            <label for="streaming">Streaming</label>
+
+
+            <input type="radio" id="trabalho" name="trabalho" value="trabalho">
+            <label for="trabalho">Trabalho</label>
+        </P>
+
+    </fieldset>
+</body>
+
+</html>
